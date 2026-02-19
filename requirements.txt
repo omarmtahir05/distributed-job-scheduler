@@ -1,0 +1,12 @@
+flask==3.0.0
+redis==5.0.1
+celery==5.3.4
+python-dotenv==1.0.0
+requests==2.31.0
+psutil==5.9.6
+pymongo==4.6.1
+flask-cors==4.0.0
+flask-socketio==5.3.5
+gunicorn==21.2.0
+boto3==1.34.0
+docker==7.0.0
